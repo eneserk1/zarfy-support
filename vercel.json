@@ -1,10 +1,8 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    { "source": "/support", "destination": "/support.html" },
-    { "source": "/privacy", "destination": "/privacy-policy.html" },
-    { "source": "/privacy-policy", "destination": "/privacy-policy.html" }
+  "redirects": [
+    { "source": "/privacy", "destination": "/privacy-policy", "permanent": true }
   ],
   "headers": [
     {
